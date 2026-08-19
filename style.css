@@ -38,6 +38,35 @@ a { color: var(--primary-dark); text-underline-offset: 4px; }
   text-align: center;
 }
 
+.language-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 24px;
+  color: var(--muted);
+  font-size: .82rem;
+}
+
+.language-switcher a {
+  display: inline-block;
+  padding: 8px;
+  color: var(--muted);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.language-switcher a[aria-current="page"] {
+  color: var(--primary-dark);
+}
+
+html[lang="ja"],
+html[lang="zh-TW"] {
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+
 .hero { padding-top: 32px; }
 
 .eyebrow {
@@ -146,6 +175,7 @@ a { color: var(--primary-dark); text-underline-offset: 4px; }
   .site-footer { margin-top: 72px; }
   .document { padding: 26px 22px; border-radius: 20px; }
   .promise { padding: 20px; }
+  .language-switcher { justify-content: center; margin-bottom: 16px; }
 }
 
 

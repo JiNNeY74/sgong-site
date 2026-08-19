@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jinney74.github.io/sgong-site/sitemap.xml
