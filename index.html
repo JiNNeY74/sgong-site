@@ -25,16 +25,21 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="스공 집중 타이머와 네 가지 포인트 컬러의 실제 앱 화면">
   <link rel="stylesheet" href="focus-studio.css">
+  <script src="focus-palette.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "스공 (SGONG)",
     "operatingSystem": "Android",
-    "applicationCategory": "UtilitiesApplication",
+    "applicationCategory": "EducationalApplication",
     "description": "광고와 회원가입 없이 사용하는 집중 타이머. 목표 집중, 자유 집중, 집중 통계 및 Focus Garden을 제공합니다.",
     "url": "https://jinney74.github.io/sgong-site/",
-    "installUrl": "https://play.google.com/store/apps/details?id=io.github.jinney74.sgong"
+    "installUrl": "https://play.google.com/store/apps/details?id=io.github.jinney74.sgong",
+    "publisher": {
+      "@type": "Organization",
+      "name": "SGONG STUDIO"
+    }
   }
   </script>
 </head>
@@ -49,10 +54,10 @@
         <a href="#garden" lang="en">Focus Garden</a>
       </nav>
       <nav class="languages" aria-label="언어 선택">
-        <a href="./" aria-current="page" aria-label="한국어">KO</a>
-        <a href="en/" lang="en" aria-label="English">EN</a>
-        <a href="ja/" lang="ja" aria-label="日本語">JA</a>
-        <a href="zh-tw/" lang="zh-TW" aria-label="繁體中文">ZH-TW</a>
+        <a href="./" lang="ko" aria-label="KO · 한국어" aria-current="page">KO</a>
+        <a href="en/" lang="en" aria-label="EN · English">EN</a>
+        <a href="ja/" lang="ja" aria-label="JA · 日本語">JA</a>
+        <a href="zh-tw/" lang="zh-TW" aria-label="ZH-TW · 繁體中文">ZH-TW</a>
       </nav>
     </header>
     <main id="main" tabindex="-1">
@@ -121,14 +126,22 @@
       <section class="themes feature" aria-labelledby="themes-title">
         <div class="wrap">
           <p class="label">화면 테마</p>
-          <h2 id="themes-title">네 가지 색으로,<br class="mobile-break"> 나만의 집중 공간.</h2>
-          <p>퍼플·그린·블루·오렌지 중 포인트 컬러를 골라보세요. 화면 모드는 시스템 설정·라이트·다크, 카드 스타일은 클래식·글래스 중에서 선택할 수 있어요.</p>
-          <ul class="palette" aria-label="포인트 컬러">
-            <li><span class="chip purple"></span>퍼플</li>
-            <li><span class="chip green"></span>그린</li>
-            <li><span class="chip blue"></span>블루</li>
-            <li><span class="chip orange"></span>오렌지</li>
-          </ul>
+          <div class="palette-layout">
+            <div>
+              <h2 id="themes-title">네 가지 색으로,<br class="mobile-break"> 나만의 집중 공간.</h2>
+              <p>퍼플·그린·블루·오렌지 중 포인트 컬러를 골라보세요. 화면 모드는 시스템 설정·라이트·다크, 카드 스타일은 클래식·글래스 중에서 선택할 수 있어요.</p>
+              <ul class="palette" aria-label="포인트 컬러 미리보기">
+                <li><a href="assets/focus-studio/purple-dark.webp" data-caption="퍼플 · 다크 클래식" data-alt="보라색 포인트의 다크 클래식 스공 홈"><span class="chip purple" aria-hidden="true"></span>퍼플</a></li>
+                <li><a href="assets/focus-studio/green-light.webp" data-caption="그린 · 라이트 클래식" data-alt="초록색 포인트의 라이트 클래식 스공 홈"><span class="chip green" aria-hidden="true"></span>그린</a></li>
+                <li><a href="assets/focus-studio/blue-light.webp" data-caption="블루 · 라이트 클래식" data-alt="파란색 포인트의 라이트 클래식 스공 홈"><span class="chip blue" aria-hidden="true"></span>블루</a></li>
+                <li><a href="assets/focus-studio/orange-dark.webp" data-caption="오렌지 · 다크 클래식" data-alt="주황색 포인트의 다크 클래식 스공 홈"><span class="chip orange" aria-hidden="true"></span>오렌지</a></li>
+              </ul>
+            </div>
+            <figure class="palette-preview" id="palette-preview" data-palette-preview data-error="색상 화면을 불러오지 못했어요. 다시 선택해 주세요.">
+              <img class="capture" src="assets/focus-studio/purple-dark.webp" width="620" height="511" alt="보라색 포인트의 다크 클래식 스공 홈" loading="lazy">
+              <figcaption aria-live="polite">퍼플 · 다크 클래식</figcaption>
+            </figure>
+          </div>
           <div class="theme-grid">
             <figure>
               <img class="capture" src="assets/focus-studio/classic-light.webp" width="620" height="511" alt="밝은 배경에 불투명한 목표 집중 카드" loading="lazy">
