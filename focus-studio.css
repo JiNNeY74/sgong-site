@@ -23,15 +23,7 @@ h3 { font-size: clamp(1.3rem, 3vw, 1.8rem); }
 .header, .footer-grid { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .3rem 1rem; }
 .header { padding-block: .75rem; }
 .header a, .footer a { display: inline-block; }
-.header .wordmark { display: inline-flex; align-items: center; gap: .45rem; font-weight: 650; font-size: clamp(1.1rem, 5vw, 1.9rem); text-decoration: none; }
-.sprout {
-  display: inline-block;
-  width: 1em;
-  height: .9em;
-  background: radial-gradient(ellipse 82% 76% at 95% 0%, currentColor 45%, transparent 47%) 0 45% / 52% 70% no-repeat,
-    radial-gradient(ellipse 90% 83% at 6% 0%, currentColor 45%, transparent 47%) 100% 0 / 52% 78% no-repeat,
-    linear-gradient(currentColor, currentColor) 50% 100% / 9% 62% no-repeat;
-}
+.header .wordmark { display: inline-flex; align-items: center; font-weight: 650; font-size: clamp(1.1rem, 5vw, 1.9rem); text-decoration: none; }
 .header nav, .footer nav { display: flex; flex-wrap: wrap; gap: .2rem .4rem; color: #dfceff; }
 .header nav a, .footer nav a { padding: .45rem .15rem; font-size: .875rem; text-decoration: none; }
 .header nav a:hover, .footer nav a:hover, .languages [aria-current] { text-decoration: underline; }
@@ -66,8 +58,6 @@ h3 { font-size: clamp(1.3rem, 3vw, 1.8rem); }
 .records p:not(.label) { color: #ebdef4; }
 .garden { background: #f7f6eb; color: #215744; }
 .garden .label { color: #285e48; }
-.garden-art { display: grid; justify-items: center; gap: .9rem; }
-.garden-art .sprout { font-size: 2.75rem; color: #347451; }
 .themes { background: #f2ecfa; }
 .themes h2 + p { color: #51455d; }
 .palette { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 1.1rem 0 0; list-style: none; }
