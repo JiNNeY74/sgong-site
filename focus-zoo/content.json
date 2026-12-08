@@ -42,14 +42,14 @@
         "중간에 쉬지 않고 하다가 끝나면 쉬어요."
       ],
       [
-        "공부할 과목이 여러 개라면, 어떤 과목부터 해요?",
+        "공부할 과목이 여러 개라면, 순서를 어떻게 정해요?",
         "평소와 같은 순서로 공부해요.",
         "오늘 할 일을 보고 순서를 정해요."
       ],
       [
         "시험 전에 배운 내용을 다시 볼 때, 어떻게 봐요?",
-        "한두 부분씩 나눠서 봐요.",
-        "여러 부분을 한 번에 이어서 봐요."
+        "중간에 잠깐 쉬고 이어서 봐요.",
+        "쉬지 않고 한 번에 봐요."
       ],
       [
         "문제를 풀다가 쉴 때, 언제 멈춰요?",
@@ -68,8 +68,8 @@
       ],
       [
         "공부할 시간이 갑자기 10분밖에 안 남았어요. 어떻게 할래요?",
-        "평소 하던 방법으로 공부하되 짧게 해요.",
-        "10분에 맞는 다른 방법으로 공부해요."
+        "평소처럼 교과서를 읽되 10분만 읽어요.",
+        "교과서 읽기 대신 요약 노트를 봐요."
       ],
       [
         "교과서에서 긴 글을 읽을 때, 어떻게 읽는 편이에요?",
@@ -101,7 +101,7 @@
         "고요 올빼미",
         "익숙한 자리에서, 한 가지에 깊게.",
         "정해 둔 시간에 한 가지에 40분 집중하기",
-        "7분 동안 화면을 벗어나 물 마시기"
+        "화면에서 눈을 떼고 물 한 잔 마시며 잠깐 쉬기"
       ],
       [
         "바람 여우",
@@ -130,12 +130,12 @@
       [
         "물결 고래",
         "오늘의 흐름을 타고, 한 가지에 깊게.",
-        "지금 궁금한 주제 한 꼭지 살펴보기",
+        "궁금한 주제 하나를 골라 이어서 공부하기",
         "5분 동안 화면이나 책에서 시선을 떼고 쉬기"
       ]
     ],
     "tips": [
-      "첫 줄만 열어두는 것부터 해보세요.",
+      "공부할 책이나 자료를 여는 것부터 시작해 보세요.",
       "필요 없는 탭을 닫거나 휴대폰을 뒤집어 보세요.",
       "쉴 때 다음에 할 일을 한 줄 남겨 보세요.",
       ""
@@ -221,14 +221,14 @@
         "I’d keep going and take a break at the end."
       ],
       [
-        "You have a few subjects to study. How do you decide what comes first?",
+        "When you have several subjects to study, how do you decide what order to study them in?",
         "I go in my usual order.",
         "I choose an order based on today’s work."
       ],
       [
         "Before a test, how do you go over what you’ve learned?",
-        "I go through one or two parts at a time.",
-        "I go through several parts in one sitting."
+        "I take a short break partway through, then keep reviewing.",
+        "I review everything in one sitting without a break."
       ],
       [
         "You’re doing practice questions. When do you stop for a break?",
@@ -247,8 +247,8 @@
       ],
       [
         "Your study time suddenly drops to 10 minutes. What would you do?",
-        "Study the usual way, just for less time.",
-        "Switch to a different way to study that fits 10 minutes."
+        "I read the textbook as usual, but only for 10 minutes.",
+        "I switch from the textbook to my summary notes."
       ],
       [
         "How do you read a long passage in a textbook?",
@@ -280,7 +280,7 @@
         "Quiet Owl",
         "Deep focus in a familiar rhythm.",
         "Spend 40 minutes on one thing at a planned time.",
-        "Step away from the screen and drink water for 7 minutes."
+        "Take a short break away from the screen and have a glass of water."
       ],
       [
         "Breezy Fox",
@@ -309,12 +309,12 @@
       [
         "Flow Whale",
         "Follow today’s flow and go deep on one thing.",
-        "Explore one small topic you’re curious about right now.",
+        "Pick one topic you’re curious about and spend some time on it.",
         "Look away from the page or screen for 5 minutes."
       ]
     ],
     "tips": [
-      "Start by opening just the first line.",
+      "Start by opening the book or materials you’ll study from.",
       "Close a few unused tabs or turn your phone face down.",
       "Leave a one-line note about what to do next.",
       ""
@@ -399,14 +399,14 @@
         "途中では休まず、終わってから休む。"
       ],
       [
-        "勉強する科目がいくつかあるとき、どうやって順番を決める？",
+        "勉強する科目がいくつかあるとき、どんな順番で進める？",
         "いつもと同じ順番で進める。",
         "今日やることを見て順番を決める。"
       ],
       [
         "テスト前に習ったことを見直すとき、どうやって復習する？",
-        "一つか二つずつ分けて見直す。",
-        "いくつかの内容を続けてまとめて見直す。"
+        "途中で少し休んでから、続きを見直す。",
+        "途中で休まず、一度に見直す。"
       ],
       [
         "問題を解いている途中で休むとき、いつ手を止める？",
@@ -425,8 +425,8 @@
       ],
       [
         "勉強できる時間が急にあと10分になったら、どうする？",
-        "いつものやり方で、時間だけ短くする。",
-        "10分に合う別のやり方に切り替える。"
+        "いつもどおり教科書を読む。今日は10分だけ。",
+        "教科書の代わりに、要点をまとめたノートを見直す。"
       ],
       [
         "教科書の長い文章を読むとき、どうやって読む？",
@@ -458,7 +458,7 @@
         "静かなフクロウ",
         "慣れたリズムで、一つのことに深く。",
         "決めた時間に一つのことに40分取り組む。",
-        "7分、画面から離れて水を飲む。"
+        "画面から目を離し、水を一杯飲んで少し休む。"
       ],
       [
         "そよ風のキツネ",
@@ -487,12 +487,12 @@
       [
         "波に乗るクジラ",
         "今日の流れに乗って、一つのテーマを深く。",
-        "今気になるテーマを一つ、小さな範囲から調べる。",
+        "今気になるテーマを一つ選んで、じっくり取り組む。",
         "5分、本や画面から目を離す。"
       ]
     ],
     "tips": [
-      "まず一行目を開くだけでも大丈夫。",
+      "まずは、勉強に使う本や資料を開いてみましょう。",
       "使わないタブを閉じるか、スマホを伏せてみましょう。",
       "休む前に、次にすることを一行だけ書いてみましょう。",
       ""
@@ -577,14 +577,14 @@
         "中途不停，寫完再休息。"
       ],
       [
-        "有好幾科要讀時，你怎麼決定先讀哪一科？",
+        "有好幾科要讀時，你會怎麼安排讀書順序？",
         "照平常的順序讀。",
         "看看今天要做什麼，再排順序。"
       ],
       [
         "考試前要複習上過的內容時，你會怎麼看？",
-        "一次看一兩個部分。",
-        "把幾個部分接著一起看。"
+        "讀到一半先休息一下，再繼續複習。",
+        "中途不休息，一次複習完。"
       ],
       [
         "做題目時要休息，你通常什麼時候停下來？",
@@ -603,8 +603,8 @@
       ],
       [
         "讀書時間突然只剩 10 分鐘，你會怎麼做？",
-        "照平常的方法讀，只是時間縮短。",
-        "換一個適合 10 分鐘的讀法。"
+        "照平常的方式讀課本，只讀 10 分鐘。",
+        "不讀課本，改看整理過的重點筆記。"
       ],
       [
         "看到課本裡一篇很長的文章，你通常怎麼讀？",
@@ -636,7 +636,7 @@
         "靜靜貓頭鷹",
         "用熟悉的節奏，專心做好一件事。",
         "在排好的時段，花 40 分鐘做一件事。",
-        "離開螢幕 7 分鐘，喝點水。"
+        "目光先離開螢幕，喝杯水，休息一下。"
       ],
       [
         "微風狐狸",
@@ -665,12 +665,12 @@
       [
         "乘浪鯨魚",
         "順著今天的步調，深入看一件事。",
-        "挑個現在好奇的小主題，從其中一點開始。",
+        "選一個自己好奇的主題，接著專心讀下去。",
         "把視線移開書本或螢幕 5 分鐘。"
       ]
     ],
     "tips": [
-      "只要先翻開第一行，就算開始了。",
+      "先把要讀的書或資料打開，就從這一步開始吧。",
       "先關掉用不到的分頁，或把手機螢幕朝下。",
       "休息前留一行字，提醒自己下一步做什麼。",
       ""
