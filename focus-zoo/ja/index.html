@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja" data-locale="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="10の質問で、自分の勉強スタイルを見つけよう。">
+<title>Focus Zoo · 小さな集中図鑑 | SGONG</title>
+<link rel="stylesheet" href="../zoo.css">
+<script type="module" src="../zoo.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top"><a href="../../ja/" class="brand" aria-label="Focus Zoo · SGONG ホーム">Focus Zoo</a><nav class="languages" aria-label="言語"><a href="../" lang="ko">한국어</a><a href="../en/" lang="en">English</a><a href="../ja/" lang="ja" aria-current="page">日本語</a><a href="../zh-tw/" lang="zh-TW">繁體中文</a></nav></header>
+<main id="main" tabindex="-1">
+<noscript><p>Focus Zoo を始めるには、ブラウザーの JavaScript を有効にしてください。</p></noscript>
+<section id="intro" aria-labelledby="title">
+<div class="intro-copy">
+<p class="eyebrow" lang="en">THE LITTLE FIELD GUIDE</p>
+<h1 id="title">あなたの勉強スタイルは、どの動物に似ている？</h1>
+<p class="lede"><span>10の質問で、自分の勉強スタイルを見つけよう。</span><span>自分に似た動物と、無理なく集中できる方法に出会えます。</span></p>
+</div>
+<div class="zoo-cover" aria-hidden="true"><span class="cover-animal squirrel"><img src="../art/squirrel.webp" width="560" height="420" alt="" decoding="async"></span><span class="cover-animal owl"><img src="../art/owl.webp" width="560" height="420" alt="" decoding="async"></span><span class="cover-animal fox"><img src="../art/fox.webp" width="560" height="420" alt="" decoding="async"></span><span class="cover-animal whale"><img src="../art/whale.webp" width="560" height="420" alt="" decoding="async"></span><span class="cover-star">✦</span><span class="cover-star">✧</span></div>
+<div class="intro-actions">
+<button id="start" class="primary" type="button" disabled>勉強タイプを見つける<span aria-hidden="true">→</span></button>
+<p class="quiz-meta">全10問・約2分・登録不要</p>
+<p class="fine">回答は保存も送信もしません。勉強の習慣を振り返るもので、診断ではありません。</p>
+<p id="load-state" role="status"></p>
+</div>
+</section>
+<section id="quiz" hidden aria-labelledby="question">
+<div class="trail"><span class="eyebrow">集中の記録</span><span id="step" aria-hidden="true"></span></div>
+<progress id="progress" class="sr" max="10" value="1" aria-label="回答の進み具合"></progress>
+<div id="segments" class="segments" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<form id="form">
+<h2 id="question" tabindex="-1" aria-describedby="quiz-guide"></h2>
+<p class="muted" id="quiz-guide">この2週間を思い出して、よくやったほうを選んでください。迷ったら、今日やりやすいほうで大丈夫です。</p>
+<fieldset aria-labelledby="question"><legend class="sr">回答を一つ選んでください。</legend><div id="choices"></div></fieldset>
+<p id="choose" role="status"></p>
+<div class="actions quiz-actions"><button id="back" type="button" class="quiet">戻る</button><button id="next" class="primary" type="submit">次へ</button></div>
+</form>
+<p class="chapter-end">一ページずつ、自分のペースで。</p>
+</section>
+<section id="result" hidden aria-labelledby="animal">
+<div class="result-head"><p class="eyebrow">わたしの勉強スタイル</p><p class="eyebrow">図鑑カード</p></div>
+<div class="portrait">
+<div class="animal-art"><img id="art" width="560" height="420" alt=""></div>
+<h2 id="animal" tabindex="-1"></h2>
+<p class="lede" id="summary"></p>
+</div>
+<p id="result-detail" class="result-detail"></p>
+<div class="routine"><h3>今日のおすすめルーティン</h3><dl><div class="routine-line"><dt>集中</dt><dd id="focus"></dd></div><div class="routine-line"><dt>休憩</dt><dd id="rest"></dd></div></dl></div>
+<p class="muted" id="result-gentle">自分のペースで、気軽に始めてみましょう。</p><p class="muted" id="tip" hidden></p><p class="encouragement" id="cheer"></p>
+<div class="actions result-actions"><a id="save" class="primary card-action" download><span aria-hidden="true">↓</span><span>カードを保存</span></a><button id="share" class="quiet" type="button"><span aria-hidden="true">↗</span><span>カードを共有</span></button><button id="again" class="quiet" type="button"><span aria-hidden="true">↻</span><span>もう一度</span></button></div>
+<p id="share-state" class="fine" role="status"></p>
+<div class="signature"><a href="../../ja/"><span class="signature-name" lang="en">SGONG</span><span class="signature-type">勉強タイマー</span></a><span class="signature-motto" lang="en">Grow a little, every day.</span></div>
+</section>
+</main>
+<footer lang="en"><a class="landing-credit" href="../../ja/"><span class="signature-motto">Grow a little, every day.</span><strong>SGONG STUDIO</strong></a><span class="quiz-motto">Grow a little, every day.</span></footer>
+</body>
+</html>

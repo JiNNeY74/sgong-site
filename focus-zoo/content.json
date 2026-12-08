@@ -1,0 +1,715 @@
+{
+  "ko": {
+    "lang": "ko",
+    "book": "작은 집중 도감",
+    "home": "스공 홈페이지",
+    "mainSkip": "본문으로 건너뛰기",
+    "title": "나는 어떤 동물처럼 공부할까?",
+    "intro": "10개의 질문으로 알아보는 나의 공부 스타일.",
+    "instructions": "최근 2주를 떠올리고, 더 자주 한 쪽을 골라요. 비슷하다면 지금 더 편한 쪽을 골라도 좋아요.",
+    "start": "나의 공부 유형 알아보기",
+    "privacy": "답변은 저장하거나 보내지 않아요. 공부 습관을 돌아보는 콘텐츠이며, 진단이 아니에요.",
+    "nojs": "Focus Zoo를 시작하려면 브라우저에서 JavaScript를 켜 주세요.",
+    "choose": "편한 쪽을 하나 골라 주세요.",
+    "prompt": "하나를 선택해 주세요.",
+    "back": "이전",
+    "next": "다음",
+    "show": "결과 보기",
+    "progress": "문항 진행률",
+    "step": "{current} / {total} 문항",
+    "today": "오늘의 나는",
+    "studyStyle": "나의 공부 스타일",
+    "routine": "오늘의 추천 루틴",
+    "focus": "집중",
+    "rest": "휴식",
+    "gentle": "나에게 맞는 속도로 가볍게 시작해 보세요.",
+    "again": "다시 하기",
+    "app": "집중 타이머",
+    "save": "카드 저장",
+    "share": "카드 공유",
+    "shareFallback": "이 브라우저에서는 이미지를 바로 공유할 수 없어요. 카드를 저장해 사진 앱에서 공유할 수 있어요.",
+    "shareFail": "카드를 공유하지 못했어요. 저장한 뒤 사진 앱에서 공유할 수 있어요.",
+    "alt": "{name} 일러스트",
+    "questions": [
+      [
+        "공부를 시작할 때 어떤 목표가 더 편한가요?",
+        "오늘은 30분 동안 공부해야지!",
+        "오늘은 문제 10개를 풀어야지!"
+      ],
+      [
+        "숙제할 시간이 40분이라면, 어떻게 할래요?",
+        "하다가 중간에 잠깐 쉬고 다시 해요.",
+        "중간에 쉬지 않고 하다가 끝나면 쉬어요."
+      ],
+      [
+        "공부할 과목이 여러 개라면, 어떤 과목부터 해요?",
+        "평소와 같은 순서로 공부해요.",
+        "오늘 할 일을 보고 순서를 정해요."
+      ],
+      [
+        "시험 전에 배운 내용을 다시 볼 때, 어떻게 봐요?",
+        "한두 부분씩 나눠서 봐요.",
+        "여러 부분을 한 번에 이어서 봐요."
+      ],
+      [
+        "문제를 풀다가 쉴 때, 언제 멈춰요?",
+        "미리 정해 둔 시간이 되면 멈춰요.",
+        "지금 풀고 있는 문제를 끝내고 멈춰요."
+      ],
+      [
+        "이번 주에 공부할 날이 세 번 있다면, 언제 할래요?",
+        "세 번 다 비슷한 시간에 해요.",
+        "그날 일정에 맞춰 시간을 정해요."
+      ],
+      [
+        "오늘 공부한 걸 한 줄로 남긴다면, 뭘 적어요?",
+        "30분 공부했다고 적어요.",
+        "문제 10개를 풀었다고 적어요."
+      ],
+      [
+        "공부할 시간이 갑자기 10분밖에 안 남았어요. 어떻게 할래요?",
+        "평소 하던 방법으로 공부하되 짧게 해요.",
+        "10분에 맞는 다른 방법으로 공부해요."
+      ],
+      [
+        "교과서에서 긴 글을 읽을 때, 어떻게 읽는 편이에요?",
+        "중간에 멈췄다가 그 자리부터 다시 읽어요.",
+        "중간에 멈추지 않고 끝까지 읽어요."
+      ],
+      [
+        "오늘 공부에 어떤 도움이 필요해요?",
+        "부담 없이 시작하기",
+        "알림이나 주변 방해 줄이기",
+        "쉬고 나서 다시 시작하기",
+        "지금은 괜찮아요."
+      ]
+    ],
+    "animals": [
+      [
+        "차곡 다람쥐",
+        "익숙한 시간에, 조금씩 차곡차곡.",
+        "익숙한 시간에 한 가지에 15분 집중하기",
+        "3분 동안 몸을 가볍게 풀기"
+      ],
+      [
+        "틈새 제비",
+        "하루의 빈틈에, 짧은 집중 한 번.",
+        "다음 빈틈에 10분 동안 단어나 요점 하나 보기",
+        "2분 동안 창밖이나 먼 곳 바라보기"
+      ],
+      [
+        "고요 올빼미",
+        "익숙한 자리에서, 한 가지에 깊게.",
+        "정해 둔 시간에 한 가지에 40분 집중하기",
+        "7분 동안 화면을 벗어나 물 마시기"
+      ],
+      [
+        "바람 여우",
+        "오늘에 맞는 시간을 골라, 한 번에 쭉.",
+        "가장 조용한 때에 핵심 한 가지에 35분 집중하기",
+        "5분 동안 가볍게 걷거나 자세를 편히 하기"
+      ],
+      [
+        "한 칸 비버",
+        "할 일을 한 칸씩, 익숙한 순서대로.",
+        "늘 하던 순서로 문제 두 개 또는 두 쪽 보기",
+        "3분 동안 몸을 가볍게 풀기"
+      ],
+      [
+        "호기심 수달",
+        "오늘 끌리는 것부터, 작은 한 조각.",
+        "지금 끌리는 예문 세 개 또는 한 쪽 보기",
+        "3분 동안 물을 마시고 먼 곳 보기"
+      ],
+      [
+        "한 장 코끼리",
+        "익숙한 흐름으로, 한 단락을 끝까지.",
+        "같은 자리에서 한 절을 읽고 한 줄로 정리하기",
+        "5분 동안 가볍게 걷거나 자세를 편히 하기"
+      ],
+      [
+        "물결 고래",
+        "오늘의 흐름을 타고, 한 가지에 깊게.",
+        "지금 궁금한 주제 한 꼭지 살펴보기",
+        "5분 동안 화면이나 책에서 시선을 떼고 쉬기"
+      ]
+    ],
+    "tips": [
+      "첫 줄만 열어두는 것부터 해보세요.",
+      "필요 없는 탭을 닫거나 휴대폰을 뒤집어 보세요.",
+      "쉴 때 다음에 할 일을 한 줄 남겨 보세요.",
+      ""
+    ],
+    "quizMeta": "10문항 · 약 2분 · 회원가입 없이",
+    "introDetail": "나와 닮은 동물과 나에게 맞는 집중 방법을 만나보세요.",
+    "resultDetails": [
+      [
+        "공부할 시간을 먼저 정하고, 평소 하던 순서로 시작하는 게 편할 수 있어요. 한 번에 길게 하기보다는 중간에 잠깐 쉬고 이어 가는 방식이 잘 맞는 편이에요.",
+        "짧은 집중도 차곡차곡 쌓여요."
+      ],
+      [
+        "공부할 분량보다 쓸 수 있는 시간을 먼저 떠올리는 편이에요. 매일 같은 시간에 하기보다 그날의 빈 시간을 골라, 짧게 나눠 하면 편할 수 있어요.",
+        "빈틈 하나를 쓴 것만으로도 충분해요."
+      ],
+      [
+        "공부할 시간을 미리 정하면 한 가지에 오래 집중하기 편한 편이에요. 익숙한 순서로 시작해서 중간에 멈추기보다 흐름을 이어 가는 걸 좋아할 수 있어요.",
+        "오늘도 익숙한 리듬으로 천천히 들어가 봐요."
+      ],
+      [
+        "분량을 채우기보다 집중할 시간을 잡는 편이에요. 늘 같은 시간에 하기보다는 오늘 일정에 맞는 때를 골라, 시작하면 흐름을 이어 가는 게 편할 수 있어요.",
+        "오늘의 리듬은 어제와 달라도 괜찮아요."
+      ],
+      [
+        "몇 분 할지보다 문제 몇 개나 몇 쪽처럼 끝낼 분량이 보이면 시작하기 편한 편이에요. 평소 하던 순서에 따라 작은 부분으로 나눠 하면 부담을 덜 수 있어요.",
+        "한 칸만 채워도 앞으로 간 거예요."
+      ],
+      [
+        "공부할 시간보다 오늘 끝내고 싶은 작은 일을 먼저 떠올리는 편이에요. 정해 둔 순서에 꼭 맞추기보다는, 그날 눈에 들어오는 것부터 하나씩 하면 편할 수 있어요.",
+        "마음이 가는 한 쪽이면 시작으로 충분해요."
+      ],
+      [
+        "시간이 다 될 때보다 단락이나 문제를 하나 끝냈을 때 멈추기가 편한 편이에요. 같은 자리나 익숙한 순서로 시작해 한 덩어리씩 쭉 이어 가는 방식이 잘 맞을 수 있어요.",
+        "한 단락을 끝냈다면 오늘의 한 걸음이에요."
+      ],
+      [
+        "정해 둔 시간보다 한 가지를 어디까지 보고 싶은지 먼저 떠올리는 편이에요. 그날 상황에 맞춰 시간과 순서를 정하고, 시작하면 한 주제에 쭉 집중하는 방식이 편할 수 있어요.",
+        "오늘도 나만의 속도로 집중해 봐요."
+      ]
+    ]
+  },
+  "en": {
+    "lang": "en",
+    "book": "The little field guide to focus",
+    "home": "SGONG homepage",
+    "backSite": "../",
+    "mainSkip": "Skip to content",
+    "title": "Which animal studies like you?",
+    "intro": "Find your study style in 10 questions.",
+    "instructions": "Think about the last two weeks. Pick what you did more often. If it’s close, go with what feels easier today.",
+    "start": "Find my study style",
+    "privacy": "Your answers aren’t saved or sent anywhere. This is a reflection on study habits, not a diagnosis.",
+    "nojs": "Enable JavaScript in your browser to start Focus Zoo.",
+    "choose": "Choose the option that feels more like you.",
+    "prompt": "Choose one answer.",
+    "back": "Back",
+    "next": "Next",
+    "show": "See my result",
+    "progress": "Question progress",
+    "step": "Question {current} of {total}",
+    "today": "Today I’m a…",
+    "studyStyle": "My study style",
+    "routine": "A routine to try today",
+    "focus": "Focus",
+    "rest": "Break",
+    "gentle": "Start small, at a pace that feels right for you.",
+    "again": "Try again",
+    "app": "Study timer",
+    "save": "Save card",
+    "share": "Share card",
+    "shareFallback": "Image sharing isn’t available here. You can save the card and share it from your photos.",
+    "shareFail": "Couldn’t share the card. You can still save it and share it from your photos.",
+    "alt": "Illustration of {name}",
+    "questions": [
+      [
+        "When you sit down to study, which goal feels easier to start with?",
+        "I’ll study for 30 minutes!",
+        "I’ll do 10 practice questions!"
+      ],
+      [
+        "You have 40 minutes for homework. How would you use them?",
+        "I’d take a short break in the middle.",
+        "I’d keep going and take a break at the end."
+      ],
+      [
+        "You have a few subjects to study. How do you decide what comes first?",
+        "I go in my usual order.",
+        "I choose an order based on today’s work."
+      ],
+      [
+        "Before a test, how do you go over what you’ve learned?",
+        "I go through one or two parts at a time.",
+        "I go through several parts in one sitting."
+      ],
+      [
+        "You’re doing practice questions. When do you stop for a break?",
+        "When the time I set is up.",
+        "When I finish the question I’m on."
+      ],
+      [
+        "You’ll study on three days this week. When would you do it?",
+        "At around the same time each day.",
+        "Whenever it fits that day’s plans."
+      ],
+      [
+        "What would you write in a one-line study log?",
+        "I studied for 30 minutes.",
+        "I did 10 practice questions."
+      ],
+      [
+        "Your study time suddenly drops to 10 minutes. What would you do?",
+        "Study the usual way, just for less time.",
+        "Switch to a different way to study that fits 10 minutes."
+      ],
+      [
+        "How do you read a long passage in a textbook?",
+        "I pause and pick up where I left off.",
+        "I read straight through to the end."
+      ],
+      [
+        "What would help you study today?",
+        "An easier way to get started",
+        "Fewer notifications or distractions",
+        "An easier way to get back to studying after a break",
+        "I’m good for now."
+      ]
+    ],
+    "animals": [
+      [
+        "Steady Squirrel",
+        "A familiar time, a little focus at a time.",
+        "Spend 15 minutes on one thing at a familiar time.",
+        "Take 3 minutes to stretch or change position."
+      ],
+      [
+        "Pocket-Time Swallow",
+        "A little focus in the gaps of the day.",
+        "Use your next 10-minute window for a word or key idea.",
+        "Look away from the screen for 2 minutes."
+      ],
+      [
+        "Quiet Owl",
+        "Deep focus in a familiar rhythm.",
+        "Spend 40 minutes on one thing at a planned time.",
+        "Step away from the screen and drink water for 7 minutes."
+      ],
+      [
+        "Breezy Fox",
+        "Pick a time that fits, then find your flow.",
+        "Use a quiet 35 minutes for one important thing.",
+        "Walk or get comfortable for 5 minutes."
+      ],
+      [
+        "Step-by-Step Beaver",
+        "One small piece, in the order you know.",
+        "Do two problems or read two pages in your usual order.",
+        "Take 3 minutes to stretch or change position."
+      ],
+      [
+        "Curious Otter",
+        "One small thing that catches your eye.",
+        "Pick three examples or one page that interests you.",
+        "Take 3 minutes to sip water and look into the distance."
+      ],
+      [
+        "Chapter Elephant",
+        "A familiar start, one section all the way through.",
+        "Read one section in your usual spot and sum it up in a line.",
+        "Walk or get comfortable for 5 minutes."
+      ],
+      [
+        "Flow Whale",
+        "Follow today’s flow and go deep on one thing.",
+        "Explore one small topic you’re curious about right now.",
+        "Look away from the page or screen for 5 minutes."
+      ]
+    ],
+    "tips": [
+      "Start by opening just the first line.",
+      "Close a few unused tabs or turn your phone face down.",
+      "Leave a one-line note about what to do next.",
+      ""
+    ],
+    "quizMeta": "10 questions · About 2 minutes · No sign-up",
+    "introDetail": "Meet the animal that studies like you and find a way to focus that feels right.",
+    "resultDetails": [
+      [
+        "You may prefer to decide how long to study and start in your usual order. Short stretches with a little break between them may suit you better than one long stretch.",
+        "Even a little focus adds up."
+      ],
+      [
+        "You tend to think about the time you have before how much you might finish. Short stretches whenever there’s room in your day may feel easier than sticking to the same time.",
+        "Using one small gap is enough for today."
+      ],
+      [
+        "Setting a study time in advance can make it easier to stay with one thing. You may like starting the usual way and keeping your train of thought going without a pause.",
+        "Ease into the rhythm you already know."
+      ],
+      [
+        "You may prefer choosing a stretch of time instead of aiming for a set number of pages. A time that suits today’s plans can help you settle in and keep going once you start.",
+        "Today’s rhythm doesn’t have to match yesterday’s."
+      ],
+      [
+        "You may find it easier to start with something you can finish, like a few questions or pages, rather than a set amount of time. Breaking work into small pieces in your usual order can make it feel lighter.",
+        "One piece done is a step forward."
+      ],
+      [
+        "You tend to start by thinking about one small thing you’d like to finish rather than how long to study. Picking a piece that interests you today may feel easier than following a set order.",
+        "One page you’re curious about is a good start."
+      ],
+      [
+        "The end of a section or question may feel like a better stopping point than the end of a timer. Starting somewhere familiar and working straight through one section can suit your rhythm.",
+        "Finishing one section is a step forward."
+      ],
+      [
+        "You may think first about where you’d like to get to, rather than how much time to spend. Choosing when and how to start based on the day can leave room to stay with one topic.",
+        "Go at your own pace today."
+      ]
+    ]
+  },
+  "ja": {
+    "lang": "ja",
+    "book": "小さな集中図鑑",
+    "home": "SGONG ホーム",
+    "mainSkip": "本文へ移動",
+    "title": "あなたの勉強スタイルは、どの動物に似ている？",
+    "intro": "10の質問で、自分の勉強スタイルを見つけよう。",
+    "instructions": "この2週間を思い出して、よくやったほうを選んでください。迷ったら、今日やりやすいほうで大丈夫です。",
+    "start": "勉強タイプを見つける",
+    "privacy": "回答は保存も送信もしません。勉強の習慣を振り返るもので、診断ではありません。",
+    "nojs": "Focus Zoo を始めるには、ブラウザーの JavaScript を有効にしてください。",
+    "choose": "自分に近いほうを一つ選んでください。",
+    "prompt": "回答を一つ選んでください。",
+    "back": "戻る",
+    "next": "次へ",
+    "show": "結果を見る",
+    "progress": "回答の進み具合",
+    "step": "全{total}問中 {current}問目",
+    "today": "今日のわたしは",
+    "studyStyle": "わたしの勉強スタイル",
+    "routine": "今日のおすすめルーティン",
+    "focus": "集中",
+    "rest": "休憩",
+    "gentle": "自分のペースで、気軽に始めてみましょう。",
+    "again": "もう一度",
+    "app": "勉強タイマー",
+    "save": "カードを保存",
+    "share": "カードを共有",
+    "shareFallback": "この環境では画像を直接共有できません。カードを保存し、写真アプリから共有できます。",
+    "shareFail": "共有できませんでした。カードを保存して写真アプリから共有できます。",
+    "alt": "{name}のイラスト",
+    "questions": [
+      [
+        "勉強を始めるとき、どちらの目標が取りかかりやすい？",
+        "今日は30分勉強しよう！",
+        "今日は問題を10問解こう！"
+      ],
+      [
+        "宿題に40分使えるなら、どうする？",
+        "途中で少し休んでから続ける。",
+        "途中では休まず、終わってから休む。"
+      ],
+      [
+        "勉強する科目がいくつかあるとき、どうやって順番を決める？",
+        "いつもと同じ順番で進める。",
+        "今日やることを見て順番を決める。"
+      ],
+      [
+        "テスト前に習ったことを見直すとき、どうやって復習する？",
+        "一つか二つずつ分けて見直す。",
+        "いくつかの内容を続けてまとめて見直す。"
+      ],
+      [
+        "問題を解いている途中で休むとき、いつ手を止める？",
+        "決めておいた時間になったとき。",
+        "今解いている問題が終わったとき。"
+      ],
+      [
+        "今週、3日勉強するなら、いつやる？",
+        "3日ともだいたい同じ時間にやる。",
+        "その日の予定に合わせて時間を決める。"
+      ],
+      [
+        "今日の勉強を一行だけ記録するなら、何を書く？",
+        "30分勉強したと書く。",
+        "問題を10問解いたと書く。"
+      ],
+      [
+        "勉強できる時間が急にあと10分になったら、どうする？",
+        "いつものやり方で、時間だけ短くする。",
+        "10分に合う別のやり方に切り替える。"
+      ],
+      [
+        "教科書の長い文章を読むとき、どうやって読む？",
+        "途中で一度止めて、その続きからまた読む。",
+        "途中で止めず、そのまま最後まで読む。"
+      ],
+      [
+        "今日の勉強に、どんな工夫があると助かる？",
+        "気軽に始める工夫",
+        "通知や気が散るものを減らす工夫",
+        "休んだあとに再開しやすくする工夫",
+        "今は特にない。"
+      ]
+    ],
+    "animals": [
+      [
+        "コツコツリス",
+        "いつもの時間に、少しずつコツコツ。",
+        "いつもの時間に、一つのことに15分取り組む。",
+        "3分、軽く体をほぐす。"
+      ],
+      [
+        "すきま時間のツバメ",
+        "一日のすきまに、ひとときの集中。",
+        "次のすきま時間に10分、単語や要点を一つ見る。",
+        "2分、窓の外や遠くを眺める。"
+      ],
+      [
+        "静かなフクロウ",
+        "慣れたリズムで、一つのことに深く。",
+        "決めた時間に一つのことに40分取り組む。",
+        "7分、画面から離れて水を飲む。"
+      ],
+      [
+        "そよ風のキツネ",
+        "今日に合う時間を選んで、そのまま続ける。",
+        "静かな時間に35分、大切なことを一つ進める。",
+        "5分、歩くか楽な姿勢で休む。"
+      ],
+      [
+        "一歩ずつ進むビーバー",
+        "いつもの順番で、一つずつ形に。",
+        "いつもの順番で問題を2つ、または2ページ読む。",
+        "3分、軽く体をほぐす。"
+      ],
+      [
+        "好奇心いっぱいのカワウソ",
+        "今日気になるところから、小さく一歩。",
+        "気になる例文を3つ、または1ページ読む。",
+        "3分、水を飲みながら遠くを眺める。"
+      ],
+      [
+        "一章ずつ読むゾウ",
+        "慣れた流れで、一まとまりを最後まで。",
+        "いつもの場所で一節を読み、一行でまとめる。",
+        "5分、歩くか楽な姿勢で休む。"
+      ],
+      [
+        "波に乗るクジラ",
+        "今日の流れに乗って、一つのテーマを深く。",
+        "今気になるテーマを一つ、小さな範囲から調べる。",
+        "5分、本や画面から目を離す。"
+      ]
+    ],
+    "tips": [
+      "まず一行目を開くだけでも大丈夫。",
+      "使わないタブを閉じるか、スマホを伏せてみましょう。",
+      "休む前に、次にすることを一行だけ書いてみましょう。",
+      ""
+    ],
+    "quizMeta": "全10問・約2分・登録不要",
+    "introDetail": "自分に似た動物と、無理なく集中できる方法に出会えます。",
+    "resultDetails": [
+      [
+        "何分やるかを決め、慣れた順番で始めると取りかかりやすいようです。一気に長く続けるより、途中で少し休んでから戻るほうが合うこともあります。",
+        "短い集中も、少しずつ積み重なります。"
+      ],
+      [
+        "終わらせる量より、使えそうな時間を先に考えることが多いようです。毎日同じ時間でなくても、その日のすきまに短く区切って取り組むと始めやすいかもしれません。",
+        "小さなすきまを一つ使えたら、それで十分です。"
+      ],
+      [
+        "先に勉強時間を決めておくと、一つのことに集中しやすいようです。いつもの順番で始め、途中で手を止めずに続けるほうが落ち着くかもしれません。",
+        "今日もいつものリズムから、ゆっくり始めましょう。"
+      ],
+      [
+        "量を決めるより、どれくらい時間を使うかを先に考える傾向があります。今日の予定に合う時間を選んで、始めたらその流れに乗って続けると心地よいかもしれません。",
+        "今日のリズムは、昨日と違っても大丈夫です。"
+      ],
+      [
+        "何分やるかよりも、何問・何ページと終わりが見えると始めやすいようです。いつもどおりの順番で、小さく分けて取り組むと気が楽かもしれません。",
+        "一つ進めたら、それも立派な一歩です。"
+      ],
+      [
+        "時間より先に、終えたい小さなことを思い浮かべるようです。決まった順番より、その日気になったところを一つずつ進めるとやりやすいかもしれません。",
+        "気になる一ページからで十分です。"
+      ],
+      [
+        "時間になったときより、一節や一問が終わったところで止めるほうが自然なようです。いつもの場所や順番で始め、一まとまりを続けて進めるやり方が合うかもしれません。",
+        "一節を終えたら、それが今日の一歩です。"
+      ],
+      [
+        "時間を決めるより、一つのテーマをどこまで見たいかを先に考えるようです。その日の予定に合う時間や順番で始め、一つのテーマに続けてじっくり取り組むと心地よいかもしれません。",
+        "今日も自分のペースで進んでみましょう。"
+      ]
+    ]
+  },
+  "zh-tw": {
+    "lang": "zh-TW",
+    "book": "小小專注圖鑑",
+    "home": "SGONG 首頁",
+    "mainSkip": "跳至主要內容",
+    "title": "你的讀書風格像哪種動物？",
+    "intro": "用 10 道題目，認識自己的讀書風格。",
+    "instructions": "想想最近兩週，選你比較常做的一個。兩個都差不多的話，就選今天比較順手的做法。",
+    "start": "看看我的讀書類型",
+    "privacy": "不儲存、不傳送你的作答。這是認識讀書習慣的小測驗，不是診斷。",
+    "nojs": "請在瀏覽器中啟用 JavaScript，才能開始 Focus Zoo。",
+    "choose": "請選一個比較適合你的做法。",
+    "prompt": "請選一個答案。",
+    "back": "上一題",
+    "next": "下一題",
+    "show": "查看結果",
+    "progress": "作答進度",
+    "step": "第 {current} 題，共 {total} 題",
+    "today": "今天的我是",
+    "studyStyle": "我的讀書風格",
+    "routine": "今天推薦的專注練習",
+    "focus": "專注",
+    "rest": "休息",
+    "gentle": "照著自己的步調，輕鬆開始吧。",
+    "again": "再測一次",
+    "app": "讀書計時器",
+    "save": "儲存卡片",
+    "share": "分享卡片",
+    "shareFallback": "這個瀏覽器無法直接分享圖片。你可以先儲存卡片，再從相簿分享。",
+    "shareFail": "未能分享卡片。你可以先儲存，再從相簿分享。",
+    "alt": "{name}插畫",
+    "questions": [
+      [
+        "準備開始讀書時，哪個目標比較容易開始？",
+        "今天要讀 30 分鐘！",
+        "今天要做完 10 題！"
+      ],
+      [
+        "如果有 40 分鐘寫作業，你會怎麼安排？",
+        "寫到一半休息一下，再接著寫。",
+        "中途不停，寫完再休息。"
+      ],
+      [
+        "有好幾科要讀時，你怎麼決定先讀哪一科？",
+        "照平常的順序讀。",
+        "看看今天要做什麼，再排順序。"
+      ],
+      [
+        "考試前要複習上過的內容時，你會怎麼看？",
+        "一次看一兩個部分。",
+        "把幾個部分接著一起看。"
+      ],
+      [
+        "做題目時要休息，你通常什麼時候停下來？",
+        "到了原本設定的時間就停。",
+        "做完現在這一題再停。"
+      ],
+      [
+        "如果這週有三天要讀書，你會怎麼挑時間？",
+        "三天都在差不多的時間讀。",
+        "配合當天的行程挑時間。"
+      ],
+      [
+        "如果只用一行記下今天讀了什麼，你會寫什麼？",
+        "我讀了 30 分鐘。",
+        "我做了 10 題。"
+      ],
+      [
+        "讀書時間突然只剩 10 分鐘，你會怎麼做？",
+        "照平常的方法讀，只是時間縮短。",
+        "換一個適合 10 分鐘的讀法。"
+      ],
+      [
+        "看到課本裡一篇很長的文章，你通常怎麼讀？",
+        "中途先停一下，之後從原處接著讀。",
+        "中途不停，一路讀到最後。"
+      ],
+      [
+        "今天讀書時，什麼會對你有幫助？",
+        "找個輕鬆一點的方式開始",
+        "少一點通知或其他干擾",
+        "休息後更容易接著做",
+        "目前這樣就好。"
+      ]
+    ],
+    "animals": [
+      [
+        "穩穩松鼠",
+        "在熟悉的時間，一點一滴累積。",
+        "在熟悉的時段，花 15 分鐘做一件事。",
+        "花 3 分鐘伸展或換個舒服的姿勢。"
+      ],
+      [
+        "善用空檔的燕子",
+        "在一天的小空檔，專注一小段。",
+        "下一個空檔花 10 分鐘看一個單字或重點。",
+        "花 2 分鐘看看窗外或遠處。"
+      ],
+      [
+        "靜靜貓頭鷹",
+        "用熟悉的節奏，專心做好一件事。",
+        "在排好的時段，花 40 分鐘做一件事。",
+        "離開螢幕 7 分鐘，喝點水。"
+      ],
+      [
+        "微風狐狸",
+        "挑個適合今天的時間，順著做下去。",
+        "找一段安靜的 35 分鐘，做一件重要的事。",
+        "走一走或換個舒服的姿勢，休息 5 分鐘。"
+      ],
+      [
+        "一步一步的河狸",
+        "照熟悉的順序，一小步一小步做。",
+        "照平常的順序做兩題或讀兩頁。",
+        "花 3 分鐘伸展或換個舒服的姿勢。"
+      ],
+      [
+        "好奇水獺",
+        "從今天有興趣的小地方開始。",
+        "找三個感興趣的例句，或讀一頁。",
+        "花 3 分鐘喝點水、看看遠方。"
+      ],
+      [
+        "一章一章讀的大象",
+        "順著熟悉的步調，讀完一整段。",
+        "在熟悉的地方讀完一小節，再寫一行摘要。",
+        "走一走或換個舒服的姿勢，休息 5 分鐘。"
+      ],
+      [
+        "乘浪鯨魚",
+        "順著今天的步調，深入看一件事。",
+        "挑個現在好奇的小主題，從其中一點開始。",
+        "把視線移開書本或螢幕 5 分鐘。"
+      ]
+    ],
+    "tips": [
+      "只要先翻開第一行，就算開始了。",
+      "先關掉用不到的分頁，或把手機螢幕朝下。",
+      "休息前留一行字，提醒自己下一步做什麼。",
+      ""
+    ],
+    "quizMeta": "10 題・約 2 分鐘・不用註冊",
+    "introDetail": "找出和你相像的動物，也試試適合你的專注方法。",
+    "resultDetails": [
+      [
+        "你可能習慣先想好要讀幾分鐘，再照平常的順序開始。比起一次讀很久，讀一段、歇一下再繼續，也許更適合你。",
+        "短短一段專注，也能慢慢累積。"
+      ],
+      [
+        "比起要完成多少，你可能先想今天有多少時間能用。不必每天同一時間，挑個空檔、分成幾小段來讀，也許更順手。",
+        "能用上一個小空檔，今天就有收穫。"
+      ],
+      [
+        "先排好讀書時間，可能讓你比較容易把注意力放在一件事上。照平常的順序開始，再順著讀下去，中途少停幾次，也許更自在。",
+        "今天也可以從熟悉的節奏慢慢開始。"
+      ],
+      [
+        "你可能習慣先抓出一段能讀書的時間，而不是先決定要讀幾頁。挑個配合今天行程的時段，開始後一路做下去，也許更舒服。",
+        "今天的節奏跟昨天不一樣，也沒關係。"
+      ],
+      [
+        "比起讀幾分鐘，先看到能做完的份量，例如兩題或兩頁，可能更容易開始。照平常順序分小段做，也許沒那麼有負擔。",
+        "完成一小步，就已經往前走了。"
+      ],
+      [
+        "你可能先想今天想完成哪件小事，再想要花多久。比起固定順序，從當下有興趣的一小段開始，也許更順手。",
+        "有興趣的一頁，就夠當作開始。"
+      ],
+      [
+        "比起時間一到就停，你可能覺得做完一題或看完一節再休息更自然。從熟悉的位置或順序開始，一段接著做完，也許更適合你。",
+        "讀完一節，就是今天的一步。"
+      ],
+      [
+        "比起要花多少時間，你可能先想這個主題想看到哪裡。挑個配合今天行程的時間和順序，開始後專心把一件事看深一點，也許很適合你。",
+        "今天也照自己的速度來就好。"
+      ]
+    ]
+  }
+}

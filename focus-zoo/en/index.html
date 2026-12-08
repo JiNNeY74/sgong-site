@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" data-locale="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Find your study style in 10 questions.">
+<title>Focus Zoo · The little field guide to focus | SGONG</title>
+<link rel="stylesheet" href="../zoo.css">
+<script type="module" src="../zoo.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a href="../../en/" class="brand" aria-label="Focus Zoo · SGONG homepage">Focus Zoo</a><nav class="languages" aria-label="Language"><a href="../" lang="ko">한국어</a><a href="../en/" lang="en" aria-current="page">English</a><a href="../ja/" lang="ja">日本語</a><a href="../zh-tw/" lang="zh-TW">繁體中文</a></nav></header>
+<main id="main" tabindex="-1">
+<noscript><p>Enable JavaScript in your browser to start Focus Zoo.</p></noscript>
+<section id="intro" aria-labelledby="title">
+<div class="intro-copy">
+<p class="eyebrow" lang="en">THE LITTLE FIELD GUIDE</p>
+<h1 id="title">Which animal studies like you?</h1>
+<p class="lede"><span>Find your study style in 10 questions.</span><span>Meet the animal that studies like you and find a way to focus that feels right.</span></p>
+</div>
+<div class="zoo-cover" aria-hidden="true"><span class="cover-animal squirrel"><img src="../art/squirrel.webp" width="560" height="420" alt="" decoding="async"></span><span class="cover-animal owl"><img src="../art/owl.webp" width="560" height="420" alt="" decoding="async"></span><span class="cover-animal fox"><img src="../art/fox.webp" width="560" height="420" alt="" decoding="async"></span><span class="cover-animal whale"><img src="../art/whale.webp" width="560" height="420" alt="" decoding="async"></span><span class="cover-star">✦</span><span class="cover-star">✧</span></div>
+<div class="intro-actions">
+<button id="start" class="primary" type="button" disabled>Find my study style<span aria-hidden="true">→</span></button>
+<p class="quiz-meta">10 questions · About 2 minutes · No sign-up</p>
+<p class="fine">Your answers aren’t saved or sent anywhere. This is a reflection on study habits, not a diagnosis.</p>
+<p id="load-state" role="status"></p>
+</div>
+</section>
+<section id="quiz" hidden aria-labelledby="question">
+<div class="trail"><span class="eyebrow">Focus trail</span><span id="step" aria-hidden="true"></span></div>
+<progress id="progress" class="sr" max="10" value="1" aria-label="Question progress"></progress>
+<div id="segments" class="segments" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<form id="form">
+<h2 id="question" tabindex="-1" aria-describedby="quiz-guide"></h2>
+<p class="muted" id="quiz-guide">Think about the last two weeks. Pick what you did more often. If it’s close, go with what feels easier today.</p>
+<fieldset aria-labelledby="question"><legend class="sr">Choose one answer.</legend><div id="choices"></div></fieldset>
+<p id="choose" role="status"></p>
+<div class="actions quiz-actions"><button id="back" type="button" class="quiet">Back</button><button id="next" class="primary" type="submit">Next</button></div>
+</form>
+<p class="chapter-end">One page at a time.</p>
+</section>
+<section id="result" hidden aria-labelledby="animal">
+<div class="result-head"><p class="eyebrow">My study style</p><p class="eyebrow">Field note</p></div>
+<div class="portrait">
+<div class="animal-art"><img id="art" width="560" height="420" alt=""></div>
+<h2 id="animal" tabindex="-1"></h2>
+<p class="lede" id="summary"></p>
+</div>
+<p id="result-detail" class="result-detail"></p>
+<div class="routine"><h3>A routine to try today</h3><dl><div class="routine-line"><dt>Focus</dt><dd id="focus"></dd></div><div class="routine-line"><dt>Break</dt><dd id="rest"></dd></div></dl></div>
+<p class="muted" id="result-gentle">Start small, at a pace that feels right for you.</p><p class="muted" id="tip" hidden></p><p class="encouragement" id="cheer"></p>
+<div class="actions result-actions"><a id="save" class="primary card-action" download><span aria-hidden="true">↓</span><span>Save card</span></a><button id="share" class="quiet" type="button"><span aria-hidden="true">↗</span><span>Share card</span></button><button id="again" class="quiet" type="button"><span aria-hidden="true">↻</span><span>Try again</span></button></div>
+<p id="share-state" class="fine" role="status"></p>
+<div class="signature"><a href="../../en/"><span class="signature-name" lang="en">SGONG</span><span class="signature-type">Study timer</span></a><span class="signature-motto" lang="en">Grow a little, every day.</span></div>
+</section>
+</main>
+<footer lang="en"><a class="landing-credit" href="../../en/"><span class="signature-motto">Grow a little, every day.</span><strong>SGONG STUDIO</strong></a><span class="quiz-motto">Grow a little, every day.</span></footer>
+</body>
+</html>
