@@ -20,35 +20,123 @@
   <meta property="og:locale:alternate" content="ko_KR">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:locale:alternate" content="ja_JP">
-  <link rel="stylesheet" href="../style.css">
-</head><body>
-  <main class="page document-page">
-    <nav class="language-switcher" aria-label="選擇語言"><a href="../faq.html" lang="ko">한국어</a><span aria-hidden="true">·</span><a href="../en/faq.html" lang="en">English</a><span aria-hidden="true">·</span><a href="../ja/faq.html" lang="ja">日本語</a><span aria-hidden="true">·</span><a href="../zh-tw/faq.html" lang="zh-TW" aria-current="page">繁體中文</a></nav>
-    <header class="document-header">
-      <a class="back-link" href="../zh-tw/index.html" aria-label="返回 SGONG 首頁">← SGONG</a>
-      <p class="eyebrow">FREQUENTLY ASKED QUESTIONS</p>
-      <h1>常見問題</h1>
-      <p class="updated">說明 Focus 紀錄的計算與統計方式。</p>
-    </header>
-    <article class="document">
-      <section class="promise"><h2>紀錄統計方式</h2><p><strong>SGONG 的所有 Focus session 都以開始日期計入統計。</strong></p><p>即使 Focus 在午夜後結束，全部時間仍會記錄在開始日期。</p></section>
-      <section><h2>1. Focus 時間如何計算？</h2><p>從你開始 Focus 到自行結束為止，都會納入紀錄。</p><p>即使螢幕關閉或 App 進入背景，Focus 仍會繼續。</p></section>
-      <section><h2>2. Focus 跨過午夜時會如何記錄？</h2><p>Focus 紀錄會以開始日期儲存。</p><p>例如 7 月 28 日晚上 11:30 開始、7 月 29 日凌晨 1:00 結束，完整 1 小時 30 分會計入 7 月 28 日。</p></section>
-      <section><h2>3. 過了午夜後，為什麼今天的紀錄中看不到 Focus？</h2><p>今天的紀錄只會顯示在今天開始的 Focus。</p><p>午夜前開始的 Focus，無論何時結束，都會顯示在開始日期的紀錄中。</p></section>
-      <section><h2>4. 關閉 App 後 Focus 還會繼續嗎？</h2><p>會。即使 App 進入背景或螢幕關閉，Focus 仍會繼續。</p><p>你需要自行結束 Focus。</p></section>
-      <section><h2>5. App 關閉或手機關機時會怎麼樣？</h2><p>若有尚未結束的 Focus，重新開啟 App 時會顯示復原選項。</p><p>你可以繼續 Focus，或選擇記錄到離開 App 的時間或目前時間。</p><p>但若手機突然關機，App 無法準確判斷實際停止學習的時間。</p></section>
-      <section><h2>6. 目前連續紀錄如何計算？</h2><p>只要一天開始至少一次專注，就會計入。</p><p>今天尚未結束，因此即使還沒開始 Focus，目前連續紀錄也不會立刻中斷。</p><p>進行中的 Focus 從開始時就會計入目前連續紀錄。</p></section>
-      <section><h2>7. 不設定目標也能使用嗎？</h2><p>可以。今日目標是選用功能。</p><p>即使未設定目標，Focus 紀錄與每日、每週、每月統計仍會正常儲存。</p></section>
-      <section><h2>8. 學習紀錄儲存在哪裡？</h2><p>所有學習紀錄與 App 設定只會儲存在你的裝置中。</p><p>SGONG 目前不使用帳號、外部伺服器儲存或雲端同步。</p></section>
-      <section><h2>9. 刪除 App 後紀錄也會消失嗎？</h2><p>會。解除安裝 App 或在 Android 設定中清除 App 儲存空間，也會刪除裝置中的學習紀錄。</p><p>只清除 App 快取通常不會刪除學習紀錄。</p></section>
-      <section><h2>10. 如何聯絡客服？</h2><p>若遇到問題或有改善建議，可透過客戶支援頁面聯絡我們。</p><p><a href="../zh-tw/support.html">前往客戶支援</a></p></section>
-    </article>
-    <footer class="site-footer document-footer">
-  <nav aria-label="頁尾導覽">
-    <a href="../zh-tw/index.html">SGONG 首頁</a><span aria-hidden="true">·</span><a href="../zh-tw/privacy.html">隱私權政策</a><span aria-hidden="true">·</span><a href="../zh-tw/support.html">客戶支援</a>
-  </nav>
-  <p class="studio">SGONG STUDIO</p>
-</footer>
+  <link rel="stylesheet" href="../renewal.css">
+</head>
+<body class="faq">
+  <a class="skip" href="#main">跳到主要內容</a>
+  <header>
+    <a href="./" class="logo">SGONG</a>
+    <nav aria-label="主選單">
+      <a href="./">首頁</a>
+      <a aria-current="page" class="active" href="faq.html">常見問題</a>
+      <a href="privacy.html">隱私權政策</a>
+      <a href="support.html">聯絡我們</a>
+    </nav>
+    <nav aria-label="語言">
+      <a lang="ko" href="../faq.html">한국어</a>
+      <a lang="en" href="../en/faq.html">English</a>
+      <a lang="ja" href="../ja/faq.html">日本語</a>
+      <a lang="zh-TW" aria-current="page" href="faq.html">繁體中文</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="hero">
+      <div>
+        <small>SGONG　 /　 FAQ</small>
+        <h1>關於專注和記錄</h1>
+        <p>了解如何選擇計時方式、查找跨日記錄，以及換手機時如何移轉資料。</p>
+      </div>
+    </div>
+    <nav class="topics" aria-label="問題分類">
+      <a href="#q0">專注</a>
+      <a href="#q2">記錄</a>
+      <a href="#q4">備份</a>
+    </nav>
+    <section id="q0">
+      <div>
+        <small aria-hidden="true">01</small>
+        <h2>該用哪種計時方式？</h2>
+        <p>想先設定時間就選目標專注。不想預設結束時間，就選自由專注。</p>
+      </div>
+    </section>
+    <section id="q1">
+      <div>
+        <small aria-hidden="true">02</small>
+        <h2>專注結束後會關閉勿擾模式嗎？</h2>
+        <p>請在裝置設定中自行開啟或關閉勿擾模式。專注結束後不會自動解除。</p>
+      </div>
+    </section>
+    <section id="q2">
+      <div>
+        <small aria-hidden="true">03</small>
+        <h2>昨晚讀到半夜，今天怎麼沒有記錄？</h2>
+        <p>請查看開始專注的日期。晚上 11 點半讀到凌晨 1 點，這 90 分鐘都算在前一天。</p>
+      </div>
+    </section>
+    <section id="q3">
+      <div>
+        <small aria-hidden="true">04</small>
+        <h2>應用程式突然關閉怎麼辦？</h2>
+        <p>如果同一部裝置仍保留進行中的狀態，重新開啟時可能會看到復原提示。儲存前請確認結束時間。</p>
+      </div>
+    </section>
+    <section id="q4">
+      <div>
+        <small aria-hidden="true">05</small>
+        <h2>換手機時如何移轉記錄？</h2>
+        <p>在設定中匯出備份檔，再到新手機選取該檔案還原。SGONG 不會自動同步。</p>
+      </div>
+    </section>
+    <section id="q5">
+      <div>
+        <small aria-hidden="true">06</small>
+        <h2>解除安裝會刪除記錄嗎？</h2>
+        <p>
+          裝置上的應用程式資料會被刪除。Android
+          是否還原資料取決於裝置設定，請先將備份檔存在應用程式以外的位置。
+        </p>
+      </div>
+    </section>
+    <section id="q6">
+      <div>
+        <small aria-hidden="true">07</small>
+        <h2>還原時會合併記錄嗎？</h2>
+        <p>備份內容可能會取代現有記錄。請先將目前的記錄另存為一份備份檔。</p>
+      </div>
+    </section>
+    <section id="q7">
+      <div>
+        <small aria-hidden="true">08</small>
+        <h2>關閉螢幕後還會計時嗎？</h2>
+        <p>關閉螢幕或切換到其他應用程式時，計時仍會繼續。讀完後請自行結束專注。</p>
+      </div>
+    </section>
+    <section id="q8">
+      <div>
+        <small aria-hidden="true">09</small>
+        <h2>一定要設定每日目標嗎？</h2>
+        <p>不需要。即使沒有設定每日目標，依然可以記錄時間並查看統計資料。</p>
+      </div>
+    </section>
+    <section id="q9">
+      <div>
+        <small aria-hidden="true">010</small>
+        <h2>連續天數怎麼算？</h2>
+        <p>依開始專注的日期計算。今天還沒開始專注，連續記錄也不會立刻中斷。</p>
+      </div>
+    </section>
+    <a class="btn" href="support.html">聯絡我們 →</a>
   </main>
+  <footer>
+    <b lang="en">Grow a little, every day.</b>
+    <nav aria-label="頁尾">
+      <a href="./">首頁</a>
+      <a href="faq.html">常見問題</a>
+      <a href="privacy.html">隱私權政策</a>
+      <a href="support.html">聯絡我們</a>
+      <a href="../focus-zoo/zh-tw/" lang="en">Focus Zoo ↗</a>
+    </nav>
+    <p lang="en">Simple is Hard　 /　 Invisible Comfort</p>
+  </footer>
 </body>
 </html>

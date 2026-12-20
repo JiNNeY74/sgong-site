@@ -20,35 +20,135 @@
   <meta property="og:locale:alternate" content="ko_KR">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:locale:alternate" content="zh_TW">
-  <link rel="stylesheet" href="../style.css">
-</head><body>
-  <main class="page document-page">
-    <nav class="language-switcher" aria-label="言語を選択"><a href="../faq.html" lang="ko">한국어</a><span aria-hidden="true">·</span><a href="../en/faq.html" lang="en">English</a><span aria-hidden="true">·</span><a href="../ja/faq.html" lang="ja" aria-current="page">日本語</a><span aria-hidden="true">·</span><a href="../zh-tw/faq.html" lang="zh-TW">繁體中文</a></nav>
-    <header class="document-header">
-      <a class="back-link" href="../ja/index.html" aria-label="SGONG ホームに戻る">← SGONG</a>
-      <p class="eyebrow">FREQUENTLY ASKED QUESTIONS</p>
-      <h1>よくある質問</h1>
-      <p class="updated">Focus記録の計測・集計基準をご案内します。</p>
-    </header>
-    <article class="document">
-      <section class="promise"><h2>記録の集計基準</h2><p><strong>SGONGのすべてのFocusセッションは、開始した日を基準に集計されます。</strong></p><p>日付をまたいでFocusを終了しても、全時間は開始日の記録として保存されます。</p></section>
-      <section><h2>1. Focus時間はどのように計測されますか？</h2><p>Focusを開始した時刻から、自分で終了した時刻まで記録されます。</p><p>画面が消灯したりアプリがバックグラウンドに移動したりしても、Focusは続きます。</p></section>
-      <section><h2>2. 日付をまたいだ記録はどうなりますか？</h2><p>Focus記録は開始日を基準に保存されます。</p><p>例：7月28日23時30分に開始し、7月29日1時に終了した場合、1時間30分すべてが7月28日の記録に集計されます。</p></section>
-      <section><h2>3. 日付が変わった後、今日の記録にFocusが表示されません。</h2><p>今日の記録には、現在の日付に開始したFocusのみ表示されます。</p><p>日付が変わる前に開始したFocusは、終了時刻にかかわらず開始日の記録で確認できます。</p></section>
-      <section><h2>4. アプリを閉じてもFocusは続きますか？</h2><p>はい。アプリがバックグラウンドに移動したり画面が消灯したりしても、Focusは続きます。</p><p>Focusを終了するには、自分で操作する必要があります。</p></section>
-      <section><h2>5. アプリが終了したり端末の電源が切れたりした場合はどうなりますか？</h2><p>進行中のFocusセッションが保存されている場合、アプリを再起動すると復旧案内が表示されます。</p><p>Focusを続けるか、アプリを離れた時点または現在まで記録するかを選べます。</p><p>ただし端末の電源が突然切れた場合、実際に勉強を終えた時刻を正確に判断することはできません。</p></section>
-      <section><h2>6. 現在の連続記録はどのように計算されますか？</h2><p>1日に1回以上Focusセッションを開始した日を数えます。</p><p>今日はまだ終わっていないため、Focusを開始していなくても現在の連続記録はすぐには途切れません。</p><p>進行中のFocusセッションも、開始時点から現在の連続記録に反映されます。</p></section>
-      <section><h2>7. 目標を設定しなくても使えますか？</h2><p>はい。今日の目標は任意です。</p><p>目標を設定しなくても、Focus記録と日・週・月の統計は保存されます。</p></section>
-      <section><h2>8. 勉強記録はどこに保存されますか？</h2><p>すべての勉強記録とアプリ設定は端末内にのみ保存されます。</p><p>現在のSGONGには、会員登録、外部サーバー保存、クラウド同期はありません。</p></section>
-      <section><h2>9. アプリを削除すると記録も削除されますか？</h2><p>はい。アプリを削除するかAndroid設定でアプリのストレージを消去すると、端末内の勉強記録も削除されます。</p><p>アプリのキャッシュだけを削除した場合、通常は勉強記録は削除されません。</p></section>
-      <section><h2>10. 問い合わせるにはどうすればよいですか？</h2><p>問題や改善のご意見がある場合は、サポートページからお問い合わせください。</p><p><a href="../ja/support.html">サポートページへ</a></p></section>
-    </article>
-    <footer class="site-footer document-footer">
-  <nav aria-label="フッターナビゲーション">
-    <a href="../ja/index.html">SGONG ホーム</a><span aria-hidden="true">·</span><a href="../ja/privacy.html">プライバシーポリシー</a><span aria-hidden="true">·</span><a href="../ja/support.html">サポート</a>
-  </nav>
-  <p class="studio">SGONG STUDIO</p>
-</footer>
+  <link rel="stylesheet" href="../renewal.css">
+</head>
+<body class="faq">
+  <a class="skip" href="#main">本文へ</a>
+  <header>
+    <a href="./" class="logo">SGONG</a>
+    <nav aria-label="メインメニュー">
+      <a href="./">ホーム</a>
+      <a aria-current="page" class="active" href="faq.html">よくある質問</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="support.html">サポート</a>
+    </nav>
+    <nav aria-label="言語">
+      <a lang="ko" href="../faq.html">한국어</a>
+      <a lang="en" href="../en/faq.html">English</a>
+      <a lang="ja" aria-current="page" href="faq.html">日本語</a>
+      <a lang="zh-TW" href="../zh-tw/faq.html">繁體中文</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="hero">
+      <div>
+        <small>SGONG　 /　 FAQ</small>
+        <h1>集中と記録について</h1>
+        <p>タイマーの選び方、日付をまたいだ記録の見方、機種変更時の手順をご案内します。</p>
+      </div>
+    </div>
+    <nav class="topics" aria-label="質問の分類">
+      <a href="#q0">集中</a>
+      <a href="#q2">記録</a>
+      <a href="#q4">バックアップ</a>
+    </nav>
+    <section id="q0">
+      <div>
+        <small aria-hidden="true">01</small>
+        <h2>どちらのタイマーを使えばいいですか？</h2>
+        <p>時間を決めて集中したいときは目標集中、終了時間を決めずに始めたいときは自由集中を選びます。</p>
+      </div>
+    </section>
+    <section id="q1">
+      <div>
+        <small aria-hidden="true">02</small>
+        <h2>集中が終わると通知の制限も解除されますか？</h2>
+        <p>通知を抑える機能は端末の設定で切り替えます。集中が終わっても自動では解除されません。</p>
+      </div>
+    </section>
+    <section id="q2">
+      <div>
+        <small aria-hidden="true">03</small>
+        <h2>深夜の記録が今日の欄にありません。</h2>
+        <p>
+          開始した日をご確認ください。午後11時半から翌午前1時まで勉強した場合、90分すべてが前日の記録になります。
+        </p>
+      </div>
+    </section>
+    <section id="q3">
+      <div>
+        <small aria-hidden="true">04</small>
+        <h2>アプリが突然終了したら？</h2>
+        <p>
+          同じ端末に途中の状態が残っていると、次に開いたときに復旧の案内が出ることがあります。保存前に終了時刻をご確認ください。
+        </p>
+      </div>
+    </section>
+    <section id="q4">
+      <div>
+        <small aria-hidden="true">05</small>
+        <h2>機種変更で記録を引き継ぐには？</h2>
+        <p>
+          設定からバックアップファイルを書き出し、新しい端末でそのファイルを選んで復元します。アプリによる自動同期はありません。
+        </p>
+      </div>
+    </section>
+    <section id="q5">
+      <div>
+        <small aria-hidden="true">06</small>
+        <h2>アンインストールすると記録は消えますか？</h2>
+        <p>
+          端末内のアプリデータは削除されます。Android
+          による復元は設定に左右されるため、先にアプリの外にバックアップを保存してください。
+        </p>
+      </div>
+    </section>
+    <section id="q6">
+      <div>
+        <small aria-hidden="true">07</small>
+        <h2>復元すると記録は統合されますか？</h2>
+        <p>
+          今の記録がバックアップの内容に置き換わる場合があります。先に現在の記録を別のファイルに保存してください。
+        </p>
+      </div>
+    </section>
+    <section id="q7">
+      <div>
+        <small aria-hidden="true">08</small>
+        <h2>画面を消しても計測されますか？</h2>
+        <p>
+          画面を消したり別のアプリに切り替えたりしても計測は続きます。勉強が終わったら手動で終了してください。
+        </p>
+      </div>
+    </section>
+    <section id="q8">
+      <div>
+        <small aria-hidden="true">09</small>
+        <h2>毎日の目標は必須ですか？</h2>
+        <p>目標を設定しなくても、集中時間を記録して統計を確認できます。</p>
+      </div>
+    </section>
+    <section id="q9">
+      <div>
+        <small aria-hidden="true">010</small>
+        <h2>連続日数はどう数えますか？</h2>
+        <p>
+          集中を開始した日を数えます。今日まだ始めていなくても、すぐに連続記録が途切れることはありません。
+        </p>
+      </div>
+    </section>
+    <a class="btn" href="support.html">サポート →</a>
   </main>
+  <footer>
+    <b lang="en">Grow a little, every day.</b>
+    <nav aria-label="フッター">
+      <a href="./">ホーム</a>
+      <a href="faq.html">よくある質問</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="support.html">サポート</a>
+      <a href="../focus-zoo/ja/" lang="en">Focus Zoo ↗</a>
+    </nav>
+    <p lang="en">Simple is Hard　 /　 Invisible Comfort</p>
+  </footer>
 </body>
 </html>
