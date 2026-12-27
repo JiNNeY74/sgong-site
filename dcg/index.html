@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>댕냥 생활백과 · Daengnyang Living Guide · デンニャン生活百科</title>
+<meta name="description" content="댕냥첩 생활백과 — 한국어 · English · 日本語">
+<link rel="canonical" href="https://jinney74.github.io/sgong-site/dcg/">
+<link rel="alternate" hreflang="ko" href="https://jinney74.github.io/sgong-site/dcg/life/ko/">
+<link rel="alternate" hreflang="en" href="https://jinney74.github.io/sgong-site/dcg/life/en/">
+<link rel="alternate" hreflang="ja" href="https://jinney74.github.io/sgong-site/dcg/life/ja/">
+<link rel="alternate" hreflang="x-default" href="https://jinney74.github.io/sgong-site/dcg/life/ko/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="댕냥첩 · 댕냥 생활백과">
+<meta property="og:title" content="댕냥 생활백과 · Daengnyang Living Guide · デンニャン生活百科">
+<meta property="og:description" content="댕냥첩 생활백과 — 한국어 · English · 日本語">
+<meta property="og:url" content="https://jinney74.github.io/sgong-site/dcg/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:image" content="https://jinney74.github.io/sgong-site/dcg/assets/brand/symbol-a-192.png">
+<meta name="twitter:card" content="summary">
+
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/brand/symbol-a-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/brand/symbol-a-180.png">
+</head>
+<body class="page-hub">
+<a class="skip-link" href="#main">본문 바로가기 · Skip to content · 本文へ</a>
+<header class="hub-header">
+  <img class="hub-logo" src="assets/brand/symbol-a-180.png" width="96" height="96" alt="">
+  <p class="hub-eyebrow">댕냥첩 · Daengnyang Cheop · デンニャンチョプ</p>
+  <h1 class="hub-title">댕냥 생활백과 · Daengnyang Living Guide · デンニャン生活百科</h1>
+</header>
+<main id="main" class="hub-main">
+  <p class="hub-lead">보고 싶은 언어를 선택해 주세요 · Choose your language · 言語を選んでください</p>
+  <nav aria-label="Language · 언어 · 言語">
+    <ul class="hub-langs">
+      <li><a class="hub-lang" href="life/ko/" hreflang="ko" lang="ko"><span class="hub-lang-name">한국어</span><span class="hub-lang-sub">댕냥 생활백과 · Korean</span></a></li>
+      <li><a class="hub-lang" href="life/en/" hreflang="en" lang="en"><span class="hub-lang-name">English</span><span class="hub-lang-sub">Daengnyang Living Guide</span></a></li>
+      <li><a class="hub-lang" href="life/ja/" hreflang="ja" lang="ja"><span class="hub-lang-name">日本語</span><span class="hub-lang-sub">デンニャン生活百科</span></a></li>
+    </ul>
+  </nav>
+  <p class="hub-note">잠시 후 선택한 언어의 생활백과로 이동해요 · You'll be taken to your language · お選びの言語へ移動します</p>
+</main>
+<footer class="hub-footer">
+  <p>댕냥첩 · Daengnyang Cheop · デンニャンチョプ</p>
+</footer>
+
+<script>
+(function () {
+  try {
+    if (location.search.indexOf('choose') !== -1) return;
+    var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || 'ko'];
+    var pick = 'ko';
+    for (var i = 0; i < langs.length; i++) {
+      var l = String(langs[i]).toLowerCase();
+      if (l.indexOf('ko') === 0) { pick = 'ko'; break; }
+      if (l.indexOf('ja') === 0) { pick = 'ja'; break; }
+      if (l.indexOf('en') === 0) { pick = 'en'; break; }
+    }
+    location.replace('life/' + pick + '/');
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>
